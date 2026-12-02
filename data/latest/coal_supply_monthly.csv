@@ -5066,6 +5066,7 @@ gas_power_m:Domestic,2026-06,424.9606,MMSCM,PPAC sectoral natural gas consumptio
 gas_power_m:Domestic,2026-07,445.2013,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Domestic,2026-08,433.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Domestic,2026-09,414.7092,MMSCM,PPAC sectoral natural gas consumption
+gas_power_m:Domestic,2026-10,436.0829,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2015-04,91.61,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2015-05,44.723,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2015-06,177.83,MMSCM,PPAC sectoral natural gas consumption
@@ -5204,6 +5205,7 @@ gas_power_m:RLNG,2026-06,215.558,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2026-07,163.6398,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2026-08,137.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:RLNG,2026-09,504.0297,MMSCM,PPAC sectoral natural gas consumption
+gas_power_m:RLNG,2026-10,293.481,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2015-04,795.452,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2015-05,816.347,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2015-06,878.52,MMSCM,PPAC sectoral natural gas consumption
@@ -5342,61 +5344,73 @@ gas_power_m:Total,2026-06,640.5186,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2026-07,608.8411,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2026-08,570.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_m:Total,2026-09,918.739,MMSCM,PPAC sectoral natural gas consumption
+gas_power_m:Total,2026-10,729.5639,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-04,13.3703,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-05,8.8946,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-06,13.3265,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-07,13.6159,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-08,9.6285,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ANDHRA PRADESH,2026-09,9.9544,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:ANDHRA PRADESH,2026-10,9.6257,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ARUNACHAL PRADESH,2026-04,0.7458,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ARUNACHAL PRADESH,2026-05,0.8198,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ARUNACHAL PRADESH,2026-06,0.4227,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ARUNACHAL PRADESH,2026-07,1.037,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ARUNACHAL PRADESH,2026-08,0.911,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:ARUNACHAL PRADESH,2026-10,0.8761,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-04,71.4484,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-05,68.4571,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-06,65.6421,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-07,70.8741,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-08,69.4201,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ASSAM,2026-09,74.1645,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:ASSAM,2026-10,74.2657,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:BIHAR,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:BIHAR,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:BIHAR,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:BIHAR,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:BIHAR,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:BIHAR,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:CHANDIGARH,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:CHANDIGARH,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:CHANDIGARH,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:CHANDIGARH,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:CHANDIGARH,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:CHANDIGARH,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:CHATTISGARH,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:DADRA & NAGAR HAVELI AND DAMAN & DIU,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-04,66.16,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-05,72.9794,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-06,93.4467,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-07,97.9682,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-08,76.204,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:DELHI,2026-09,103.4442,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:DELHI,2026-10,83.5576,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-04,1.4989,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-05,1.5323,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-06,0.7078,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-07,1.5724,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-08,0.8543,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:EASTERN OFFSHORE,2026-09,0.8429,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:EASTERN OFFSHORE,2026-10,0.904,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GOA,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GOA,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GOA,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GOA,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GOA,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:GOA,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-04,95.3505,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-05,88.3862,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-06,113.8586,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-07,74.1505,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-08,66.4355,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT,2026-09,224.857,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:GUJARAT,2026-10,139.0353,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT OFFSHORE,2026-04,0.39,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:GUJARAT OFFSHORE,2026-05,0.43,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:HARYANA,2026-04,4.1175,MMSCM,PPAC sectoral natural gas consumption
@@ -5405,102 +5419,120 @@ gas_power_state_m:HARYANA,2026-06,5.9315,MMSCM,PPAC sectoral natural gas consump
 gas_power_state_m:HARYANA,2026-07,2.7784,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:HARYANA,2026-08,4.2706,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:HARYANA,2026-09,15.525,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:HARYANA,2026-10,14.4373,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-04,0.88,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-05,0.94,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-07,0.003,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-08,0.0045,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:JHARKHAND,2026-09,0.0043,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:JHARKHAND,2026-10,0.9992,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KARNATAKA,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KARNATAKA,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KARNATAKA,2026-07,3.4998,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KARNATAKA,2026-08,1.5793,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KARNATAKA,2026-09,25.519,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:KARNATAKA,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KERALA,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KERALA,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KERALA,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KERALA,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:KERALA,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:KERALA,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-04,0.84,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-05,0.9,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-06,0.8488,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-07,0.8635,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-08,0.8818,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MADHYA PRADESH,2026-09,0.8474,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:MADHYA PRADESH,2026-10,0.8937,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-04,109.9877,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-05,112.0381,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-06,89.4492,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-07,85.9263,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-08,83.39,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:MAHARASHTRA,2026-09,158.4166,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:MAHARASHTRA,2026-10,115.7727,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:NOT ASSIGNED,2026-04,7.09,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:NOT ASSIGNED,2026-05,7.3,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:NOT ASSIGNED,2026-06,7.0113,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:NOT ASSIGNED,2026-07,6.4414,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:NOT ASSIGNED,2026-09,10.8058,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:NOT ASSIGNED,2026-10,10.5603,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ODISHA,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ODISHA,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ODISHA,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ODISHA,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:ODISHA,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:ODISHA,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-04,4.6674,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-05,3.3542,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-06,4.0819,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-07,4.6972,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-08,4.6474,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUDUCHERRY,2026-09,4.5516,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:PUDUCHERRY,2026-10,4.014,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUNJAB,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUNJAB,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUNJAB,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUNJAB,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:PUNJAB,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:PUNJAB,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-04,58.0637,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-05,79.6627,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-06,51.5168,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-07,52.3927,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-08,49.5376,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:RAJASTHAN,2026-09,60.2881,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:RAJASTHAN,2026-10,41.8035,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-04,29.6298,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-05,25.2333,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-06,29.132,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-07,28.6609,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-08,28.7725,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TAMIL NADU,2026-09,28.0117,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:TAMIL NADU,2026-10,31.2724,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TELANGANA,2026-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TELANGANA,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TELANGANA,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TELANGANA,2026-08,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TELANGANA,2026-09,0.0,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:TELANGANA,2026-10,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-04,79.0327,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-05,80.2424,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-06,77.135,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-07,87.7923,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-08,93.7527,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:TRIPURA,2026-09,85.6369,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:TRIPURA,2026-10,96.7971,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-04,12.0236,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-05,14.88,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-06,15.5236,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-07,8.2025,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-08,13.7394,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTAR PRADESH,2026-09,54.7953,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:UTTAR PRADESH,2026-10,38.6509,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-04,1.9056,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-05,1.2495,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-06,5.9251,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-07,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-08,0.3168,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:UTTARAKHAND,2026-09,1.8006,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:UTTARAKHAND,2026-10,4.3848,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-04,1.64,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-05,0.89,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-06,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-07,0.84,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-08,1.5772,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WEST BENGAL,2026-09,1.5545,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:WEST BENGAL,2026-10,1.5245,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-04,65.305,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-05,67.7589,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-06,66.559,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-07,67.5248,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-08,64.3043,MMSCM,PPAC sectoral natural gas consumption
 gas_power_state_m:WESTERN OFFSHORE,2026-09,57.7192,MMSCM,PPAC sectoral natural gas consumption
+gas_power_state_m:WESTERN OFFSHORE,2026-10,60.1891,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Agriculture,2015-04,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Agriculture,2015-05,0.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Agriculture,2015-06,0.0,MMSCM,PPAC sectoral natural gas consumption
@@ -5639,6 +5671,7 @@ gas_sector_m:Agriculture,2026-06,15.8011,MMSCM,PPAC sectoral natural gas consump
 gas_sector_m:Agriculture,2026-07,15.4848,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Agriculture,2026-08,17.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Agriculture,2026-09,19.3356,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Agriculture,2026-10,17.5572,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2015-04,415.097,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2015-05,417.824,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2015-06,398.711,MMSCM,PPAC sectoral natural gas consumption
@@ -5777,6 +5810,7 @@ gas_sector_m:CGD,2026-06,1747.6874,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2026-07,1780.1062,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2026-08,1667.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:CGD,2026-09,1573.3377,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:CGD,2026-10,1583.4082,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Fertilizer,2015-04,1260.592,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Fertilizer,2015-05,1295.709,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Fertilizer,2015-06,1260.217,MMSCM,PPAC sectoral natural gas consumption
@@ -5915,6 +5949,7 @@ gas_sector_m:Fertilizer,2026-06,1655.2453,MMSCM,PPAC sectoral natural gas consum
 gas_sector_m:Fertilizer,2026-07,1773.6969,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Fertilizer,2026-08,1714.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Fertilizer,2026-09,1682.94,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Fertilizer,2026-10,1721.4186,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Industrial,2015-04,32.749,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Industrial,2015-05,30.28,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Industrial,2015-06,20.224,MMSCM,PPAC sectoral natural gas consumption
@@ -6053,6 +6088,7 @@ gas_sector_m:Industrial,2026-06,38.1058,MMSCM,PPAC sectoral natural gas consumpt
 gas_sector_m:Industrial,2026-07,44.1234,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Industrial,2026-08,65.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Industrial,2026-09,60.9373,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Industrial,2026-10,87.0016,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:LPG Shrinkage,2015-04,66.22,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:LPG Shrinkage,2015-05,63.03,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:LPG Shrinkage,2015-06,74.31,MMSCM,PPAC sectoral natural gas consumption
@@ -6191,6 +6227,7 @@ gas_sector_m:LPG Shrinkage,2026-06,79.928,MMSCM,PPAC sectoral natural gas consum
 gas_sector_m:LPG Shrinkage,2026-07,77.9407,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:LPG Shrinkage,2026-08,79.55,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:LPG Shrinkage,2026-09,83.8854,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:LPG Shrinkage,2026-10,82.0502,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Manufacturing,2015-04,11.696,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Manufacturing,2015-05,21.838,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Manufacturing,2015-06,18.742,MMSCM,PPAC sectoral natural gas consumption
@@ -6329,6 +6366,7 @@ gas_sector_m:Manufacturing,2026-06,108.3001,MMSCM,PPAC sectoral natural gas cons
 gas_sector_m:Manufacturing,2026-07,117.8165,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Manufacturing,2026-08,118.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Manufacturing,2026-09,108.7873,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Manufacturing,2026-10,115.4388,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Other/Misc,2015-04,385.891,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Other/Misc,2015-05,362.5251,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Other/Misc,2015-06,357.7259,MMSCM,PPAC sectoral natural gas consumption
@@ -6467,6 +6505,7 @@ gas_sector_m:Other/Misc,2026-06,711.9942,MMSCM,PPAC sectoral natural gas consump
 gas_sector_m:Other/Misc,2026-07,731.7045,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Other/Misc,2026-08,789.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Other/Misc,2026-09,691.6805,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Other/Misc,2026-10,802.3316,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Petrochemical,2015-04,232.354,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Petrochemical,2015-05,240.1384,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Petrochemical,2015-06,294.171,MMSCM,PPAC sectoral natural gas consumption
@@ -6605,6 +6644,7 @@ gas_sector_m:Petrochemical,2026-06,199.624,MMSCM,PPAC sectoral natural gas consu
 gas_sector_m:Petrochemical,2026-07,286.8047,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Petrochemical,2026-08,286.76,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Petrochemical,2026-09,281.6969,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Petrochemical,2026-10,296.2601,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2015-04,24.48,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2015-05,26.13,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2015-06,28.81,MMSCM,PPAC sectoral natural gas consumption
@@ -6738,11 +6778,12 @@ gas_sector_m:Pipeline I/C,2026-01,153.4607,MMSCM,PPAC sectoral natural gas consu
 gas_sector_m:Pipeline I/C,2026-02,138.6756,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2026-03,148.8747,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2026-04,148.1452,MMSCM,PPAC sectoral natural gas consumption
-gas_sector_m:Pipeline I/C,2026-05,112.0779,MMSCM,PPAC sectoral natural gas consumption
-gas_sector_m:Pipeline I/C,2026-06,217.3994,MMSCM,PPAC sectoral natural gas consumption
-gas_sector_m:Pipeline I/C,2026-07,45.712,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Pipeline I/C,2026-05,158.5579,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Pipeline I/C,2026-06,155.5938,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Pipeline I/C,2026-07,160.222,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2026-08,157.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Pipeline I/C,2026-09,156.117,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Pipeline I/C,2026-10,157.6644,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2015-04,795.452,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2015-05,816.347,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2015-06,878.52,MMSCM,PPAC sectoral natural gas consumption
@@ -6881,6 +6922,7 @@ gas_sector_m:Power,2026-06,640.5186,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2026-07,608.8411,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2026-08,570.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Power,2026-09,918.739,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Power,2026-10,729.5639,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Refinery,2015-04,396.482,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Refinery,2015-05,470.4923,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Refinery,2015-06,471.9805,MMSCM,PPAC sectoral natural gas consumption
@@ -7019,6 +7061,7 @@ gas_sector_m:Refinery,2026-06,439.0527,MMSCM,PPAC sectoral natural gas consumpti
 gas_sector_m:Refinery,2026-07,482.0899,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Refinery,2026-08,339.0,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Refinery,2026-09,219.3386,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Refinery,2026-10,269.7794,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Sponge Iron/Steel,2015-04,62.976,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Sponge Iron/Steel,2015-05,66.867,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Sponge Iron/Steel,2015-06,53.482,MMSCM,PPAC sectoral natural gas consumption
@@ -7157,6 +7200,7 @@ gas_sector_m:Sponge Iron/Steel,2026-06,53.1773,MMSCM,PPAC sectoral natural gas c
 gas_sector_m:Sponge Iron/Steel,2026-07,54.81,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Sponge Iron/Steel,2026-08,54.02,MMSCM,PPAC sectoral natural gas consumption
 gas_sector_m:Sponge Iron/Steel,2026-09,45.5406,MMSCM,PPAC sectoral natural gas consumption
+gas_sector_m:Sponge Iron/Steel,2026-10,92.599,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2015-04,2148.689,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2015-05,2249.441,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2015-06,2134.955,MMSCM,PPAC sectoral natural gas consumption
@@ -7290,11 +7334,12 @@ gas_total_m:Domestic,2026-01,2831.6891,MMSCM,PPAC sectoral natural gas consumpti
 gas_total_m:Domestic,2026-02,2555.0981,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2026-03,2714.0285,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2026-04,2588.4098,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Domestic,2026-05,2708.268,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Domestic,2026-06,2613.7371,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Domestic,2026-07,2683.2709,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Domestic,2026-05,2754.748,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Domestic,2026-06,2551.9315,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Domestic,2026-07,2797.7809,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2026-08,2786.0,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Domestic,2026-09,2636.7255,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Domestic,2026-10,2706.6302,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2015-04,1535.3,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2015-05,1561.7398,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2015-06,1721.9384,MMSCM,PPAC sectoral natural gas consumption
@@ -7433,6 +7478,7 @@ gas_total_m:RLNG,2026-06,3293.0968,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2026-07,3335.86,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2026-08,3071.0,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:RLNG,2026-09,3205.6104,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:RLNG,2026-10,3248.4429,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2015-04,3683.989,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2015-05,3811.1808,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2015-06,3856.8934,MMSCM,PPAC sectoral natural gas consumption
@@ -7566,11 +7612,12 @@ gas_total_m:Total,2026-01,6147.3942,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2026-02,5436.0809,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2026-03,4810.1014,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2026-04,5111.6142,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Total,2026-05,5713.5429,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Total,2026-06,5906.8339,MMSCM,PPAC sectoral natural gas consumption
-gas_total_m:Total,2026-07,6019.1308,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Total,2026-05,5760.0229,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Total,2026-06,5845.0283,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Total,2026-07,6133.6408,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2026-08,5856.93,MMSCM,PPAC sectoral natural gas consumption
 gas_total_m:Total,2026-09,5842.3359,MMSCM,PPAC sectoral natural gas consumption
+gas_total_m:Total,2026-10,5955.0731,MMSCM,PPAC sectoral natural gas consumption
 import_power_m:Blending,2015-03,3.9,Mt,"CEA monthly import coal report (cea.nic.in PDF), Mar 2015"
 import_power_m:Blending,2017-03,1.257,Mt,"CEA monthly import coal report (cea.nic.in PDF), Mar 2017"
 import_power_m:Blending,2017-04,1.078,Mt,"CEA monthly import coal report (cea.nic.in PDF), Apr 2017"
