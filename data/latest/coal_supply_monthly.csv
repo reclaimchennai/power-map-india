@@ -11393,6 +11393,7 @@ port_coal_fytd:NonMajor-All,2026-07,67.4947,Mt,"MoPSW Transport Research, Non-Ma
 port_coal_fytd:NonMajor-All,2026-08,84.5049,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_fytd:NonMajor-All,2026-09,99.4219,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_fytd:NonMajor-All,2026-10,117.9584,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_fytd:NonMajor-All,2026-11,135.8571,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_fytd:NonMajor-Coking,2017-12,19.602,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Coking,2018-01,21.93,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Coking,2018-02,24.063,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
@@ -11473,6 +11474,7 @@ port_coal_fytd:NonMajor-Coking,2025-07,17.8686,Mt,"MoPSW Transport Research, Non
 port_coal_fytd:NonMajor-Coking,2025-08,22.2151,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Coking,2025-09,26.499,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Coking,2025-10,30.6647,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_fytd:NonMajor-Coking,2025-11,34.3569,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Coking,2026-04,3.1684,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Coking,2026-05,7.5321,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_fytd:NonMajor-Coking,2026-06,11.0424,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -11480,6 +11482,7 @@ port_coal_fytd:NonMajor-Coking,2026-07,15.0266,Mt,"MoPSW Transport Research, Non
 port_coal_fytd:NonMajor-Coking,2026-08,18.1645,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_fytd:NonMajor-Coking,2026-09,21.3068,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_fytd:NonMajor-Coking,2026-10,25.2186,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_fytd:NonMajor-Coking,2026-11,28.0865,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_fytd:NonMajor-Other,2017-12,36.13,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Other,2018-01,40.176,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Other,2018-02,44.213,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
@@ -11560,6 +11563,7 @@ port_coal_fytd:NonMajor-Other,2025-07,38.6122,Mt,"MoPSW Transport Research, Non-
 port_coal_fytd:NonMajor-Other,2025-08,46.7413,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Other,2025-09,53.123,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Other,2025-10,60.2372,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_fytd:NonMajor-Other,2025-11,66.9604,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Other,2026-04,6.0836,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Other,2026-05,12.1525,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_fytd:NonMajor-Other,2026-06,18.162,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -11567,6 +11571,7 @@ port_coal_fytd:NonMajor-Other,2026-07,23.2747,Mt,"MoPSW Transport Research, Non-
 port_coal_fytd:NonMajor-Other,2026-08,29.8342,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_fytd:NonMajor-Other,2026-09,36.9448,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_fytd:NonMajor-Other,2026-10,41.5127,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_fytd:NonMajor-Other,2026-11,47.3143,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_fytd:NonMajor-Thermal,2017-12,45.004,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Thermal,2018-01,49.628,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Thermal,2018-02,53.457,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
@@ -11647,6 +11652,7 @@ port_coal_fytd:NonMajor-Thermal,2025-07,15.4445,Mt,"MoPSW Transport Research, No
 port_coal_fytd:NonMajor-Thermal,2025-08,19.9582,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Thermal,2025-09,26.3508,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Thermal,2025-10,30.2996,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_fytd:NonMajor-Thermal,2025-11,36.7087,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_fytd:NonMajor-Thermal,2026-04,6.2434,Mt,derived from MoPSW FY-cumulative and monthly columns
 port_coal_fytd:NonMajor-Thermal,2026-05,14.0009,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_fytd:NonMajor-Thermal,2026-06,21.5237,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -11654,6 +11660,7 @@ port_coal_fytd:NonMajor-Thermal,2026-07,29.1934,Mt,"MoPSW Transport Research, No
 port_coal_fytd:NonMajor-Thermal,2026-08,36.5062,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_fytd:NonMajor-Thermal,2026-09,41.1703,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_fytd:NonMajor-Thermal,2026-10,51.2271,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_fytd:NonMajor-Thermal,2026-11,60.4564,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_m:Major-All,2016-04,12.796,Mt,"MoPSW Transport Research, Major Ports cargo report 2018-03 (Cargo_Traffic_Handled_at_Major_Ports_during_and_upto_March_2018_0.pdf) [monthly table, previous FY]"
 port_coal_m:Major-All,2016-05,13.818,Mt,"MoPSW Transport Research, Major Ports cargo report 2018-03 (Cargo_Traffic_Handled_at_Major_Ports_during_and_upto_March_2018_0.pdf) [monthly table, previous FY]"
 port_coal_m:Major-All,2016-06,13.57,Mt,"MoPSW Transport Research, Major Ports cargo report 2018-03 (Cargo_Traffic_Handled_at_Major_Ports_during_and_upto_March_2018_0.pdf) [monthly table, previous FY]"
@@ -12132,6 +12139,7 @@ port_coal_m:NonMajor-All,2026-07,16.7666,Mt,"MoPSW Transport Research, Non-Major
 port_coal_m:NonMajor-All,2026-08,17.0102,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_m:NonMajor-All,2026-09,14.917,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_m:NonMajor-All,2026-10,18.5365,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_m:NonMajor-All,2026-11,17.7312,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_m:NonMajor-Coking,2018-01,2.328,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Coking,2018-02,2.133,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Coking,2019-01,2.8594,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf)"
@@ -12209,6 +12217,7 @@ port_coal_m:NonMajor-Coking,2025-07,4.724,Mt,"MoPSW Transport Research, Non-Majo
 port_coal_m:NonMajor-Coking,2025-08,4.3466,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Coking,2025-09,4.2838,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Coking,2025-10,4.1658,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_m:NonMajor-Coking,2025-11,3.6921,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Coking,2026-04,3.1684,Mt,derived from MoPSW FY-cumulative columns
 port_coal_m:NonMajor-Coking,2026-05,4.3637,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_m:NonMajor-Coking,2026-06,3.5103,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -12216,6 +12225,7 @@ port_coal_m:NonMajor-Coking,2026-07,3.9842,Mt,"MoPSW Transport Research, Non-Maj
 port_coal_m:NonMajor-Coking,2026-08,3.1379,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_m:NonMajor-Coking,2026-09,3.1423,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_m:NonMajor-Coking,2026-10,3.4204,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_m:NonMajor-Coking,2026-11,2.8679,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_m:NonMajor-Other,2018-01,4.046,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Other,2018-02,4.037,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Other,2019-01,4.6314,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf)"
@@ -12293,6 +12303,7 @@ port_coal_m:NonMajor-Other,2025-07,7.521,Mt,"MoPSW Transport Research, Non-Major
 port_coal_m:NonMajor-Other,2025-08,8.1291,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Other,2025-09,6.3817,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Other,2025-10,7.1142,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_m:NonMajor-Other,2025-11,6.7232,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Other,2026-04,6.0836,Mt,derived from MoPSW FY-cumulative columns
 port_coal_m:NonMajor-Other,2026-05,6.0689,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_m:NonMajor-Other,2026-06,6.0095,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -12300,6 +12311,7 @@ port_coal_m:NonMajor-Other,2026-07,5.1127,Mt,"MoPSW Transport Research, Non-Majo
 port_coal_m:NonMajor-Other,2026-08,6.5595,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_m:NonMajor-Other,2026-09,7.1106,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_m:NonMajor-Other,2026-10,7.0626,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_m:NonMajor-Other,2026-11,5.8016,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_m:NonMajor-Thermal,2018-01,4.624,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Thermal,2018-02,3.83,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-02 (Writeup_Monthly_cargo_traffic_handled_at_Non-Major_Ports_during_and_upto_February_2019.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Thermal,2019-01,5.5695,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2019-01 (April-January_2018-19_Non_major_Ports-compressed.pdf)"
@@ -12377,6 +12389,7 @@ port_coal_m:NonMajor-Thermal,2025-07,3.0474,Mt,"MoPSW Transport Research, Non-Ma
 port_coal_m:NonMajor-Thermal,2025-08,4.5137,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Thermal,2025-09,6.3925,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Thermal,2025-10,3.9488,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf) [year-earlier column]"
+port_coal_m:NonMajor-Thermal,2025-11,6.4091,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf) [year-earlier column]"
 port_coal_m:NonMajor-Thermal,2026-04,6.2434,Mt,derived from MoPSW FY-cumulative columns
 port_coal_m:NonMajor-Thermal,2026-05,7.7575,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-05 (Cargo_handled_at_Non-_Major_Ports_May_2026.pdf)"
 port_coal_m:NonMajor-Thermal,2026-06,7.5228,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-06 (Cargo_handled_at_Non-Major_Ports_June_2026.pdf)"
@@ -12384,6 +12397,7 @@ port_coal_m:NonMajor-Thermal,2026-07,7.6697,Mt,"MoPSW Transport Research, Non-Ma
 port_coal_m:NonMajor-Thermal,2026-08,7.3128,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-08 (Non-Major_Cargo_report_August_2026_0.pdf)"
 port_coal_m:NonMajor-Thermal,2026-09,4.6641,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-09 (Cargo_handled_at_Non-Major_Ports_Sep_2026.pdf)"
 port_coal_m:NonMajor-Thermal,2026-10,8.0535,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-10 (Cargo_handled_at_Non-Major_Ports_October_2026.pdf)"
+port_coal_m:NonMajor-Thermal,2026-11,9.0617,Mt,"MoPSW Transport Research, Non-Major Ports cargo report 2026-11 (Cargo_handled_at_Non-Major_Ports_November_2026.pdf)"
 port_coal_m:Total-All,2018-01,26.158,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-All,2018-02,22.372,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-All,2019-01,26.1963,Mt,sum of MoPSW major + non-major port reports
@@ -12551,6 +12565,7 @@ port_coal_m:Total-Coking,2025-07,8.39,Mt,sum of MoPSW major + non-major port rep
 port_coal_m:Total-Coking,2025-08,7.2511,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Coking,2025-09,7.5683,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Coking,2025-10,7.8839,Mt,sum of MoPSW major + non-major port reports
+port_coal_m:Total-Coking,2025-11,7.3437,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Coking,2026-04,6.3481,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Coking,2026-05,8.7122,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Coking,2026-06,6.7757,Mt,sum of MoPSW major + non-major port reports
@@ -12635,6 +12650,7 @@ port_coal_m:Total-Other,2025-07,9.6248,Mt,sum of MoPSW major + non-major port re
 port_coal_m:Total-Other,2025-08,10.1598,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Other,2025-09,9.0779,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Other,2025-10,9.6338,Mt,sum of MoPSW major + non-major port reports
+port_coal_m:Total-Other,2025-11,9.2912,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Other,2026-04,9.1739,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Other,2026-05,8.6255,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Other,2026-06,8.2484,Mt,sum of MoPSW major + non-major port reports
@@ -12719,6 +12735,7 @@ port_coal_m:Total-Thermal,2025-07,11.5006,Mt,sum of MoPSW major + non-major port
 port_coal_m:Total-Thermal,2025-08,13.1636,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Thermal,2025-09,15.8529,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Thermal,2025-10,14.9166,Mt,sum of MoPSW major + non-major port reports
+port_coal_m:Total-Thermal,2025-11,16.098,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Thermal,2026-04,17.1233,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Thermal,2026-05,19.2686,Mt,sum of MoPSW major + non-major port reports
 port_coal_m:Total-Thermal,2026-06,18.218,Mt,sum of MoPSW major + non-major port reports
