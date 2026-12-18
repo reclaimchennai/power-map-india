@@ -8123,6 +8123,7 @@ imports_m:Anthracite,2026-06,0.155753,Mt,Ministry of Commerce TradeStat (HS 2701
 imports_m:Anthracite,2026-07,0.15715,Mt,Ministry of Commerce TradeStat (HS 27011100)
 imports_m:Anthracite,2026-08,0.208773,Mt,Ministry of Commerce TradeStat (HS 27011100)
 imports_m:Anthracite,2026-09,0.361525,Mt,Ministry of Commerce TradeStat (HS 27011100)
+imports_m:Anthracite,2026-10,0.215058,Mt,Ministry of Commerce TradeStat (HS 27011100)
 imports_m:Coke,2017-01,0.223204,Mt,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
 imports_m:Coke,2017-02,0.215803,Mt,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
 imports_m:Coke,2017-03,0.243433,Mt,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
@@ -8240,6 +8241,7 @@ imports_m:Coke,2026-06,0.482386,Mt,Ministry of Commerce TradeStat (HS 2704)
 imports_m:Coke,2026-07,0.57154,Mt,Ministry of Commerce TradeStat (HS 2704)
 imports_m:Coke,2026-08,0.590118,Mt,Ministry of Commerce TradeStat (HS 2704)
 imports_m:Coke,2026-09,0.402046,Mt,Ministry of Commerce TradeStat (HS 2704)
+imports_m:Coke,2026-10,0.735869,Mt,Ministry of Commerce TradeStat (HS 2704)
 imports_m:Coking,2017-01,3.357919,Mt,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
 imports_m:Coking,2017-02,3.539542,Mt,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
 imports_m:Coking,2017-03,3.204857,Mt,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
@@ -8357,6 +8359,7 @@ imports_m:Coking,2026-06,4.895721,Mt,Ministry of Commerce TradeStat (HS 27011910
 imports_m:Coking,2026-07,5.683188,Mt,Ministry of Commerce TradeStat (HS 27011910)
 imports_m:Coking,2026-08,4.572036,Mt,Ministry of Commerce TradeStat (HS 27011910)
 imports_m:Coking,2026-09,4.318759,Mt,Ministry of Commerce TradeStat (HS 27011910)
+imports_m:Coking,2026-10,4.553313,Mt,Ministry of Commerce TradeStat (HS 27011910)
 imports_m:Lignite,2017-06,1e-06,Mt,Ministry of Commerce TradeStat (HS 2702) [year-earlier column]
 imports_m:Lignite,2017-07,1.8e-05,Mt,Ministry of Commerce TradeStat (HS 2702) [year-earlier column]
 imports_m:Lignite,2018-03,9.6e-05,Mt,Ministry of Commerce TradeStat (HS 2702)
@@ -8428,6 +8431,7 @@ imports_m:Lignite,2026-05,0.000629,Mt,Ministry of Commerce TradeStat (HS 2702)
 imports_m:Lignite,2026-06,0.000109,Mt,Ministry of Commerce TradeStat (HS 2702)
 imports_m:Lignite,2026-07,0.000237,Mt,Ministry of Commerce TradeStat (HS 2702)
 imports_m:Lignite,2026-09,5.1e-05,Mt,Ministry of Commerce TradeStat (HS 2702)
+imports_m:Lignite,2026-10,0.000135,Mt,Ministry of Commerce TradeStat (HS 2702)
 imports_m:Other,2017-01,0.635323,Mt,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
 imports_m:Other,2017-02,0.567158,Mt,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
 imports_m:Other,2017-03,0.49253,Mt,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
@@ -8545,6 +8549,7 @@ imports_m:Other,2026-06,2.02375,Mt,Ministry of Commerce TradeStat (HS 27011990)
 imports_m:Other,2026-07,1.608641,Mt,Ministry of Commerce TradeStat (HS 27011990)
 imports_m:Other,2026-08,1.787361,Mt,Ministry of Commerce TradeStat (HS 27011990)
 imports_m:Other,2026-09,1.815598,Mt,Ministry of Commerce TradeStat (HS 27011990)
+imports_m:Other,2026-10,1.842621,Mt,Ministry of Commerce TradeStat (HS 27011990)
 imports_m:Thermal,2017-01,9.385884,Mt,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
 imports_m:Thermal,2017-02,9.722522,Mt,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
 imports_m:Thermal,2017-03,11.587386,Mt,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
@@ -8662,6 +8667,7 @@ imports_m:Thermal,2026-06,12.123824,Mt,Ministry of Commerce TradeStat (HS 270119
 imports_m:Thermal,2026-07,16.777959,Mt,Ministry of Commerce TradeStat (HS 27011920)
 imports_m:Thermal,2026-08,11.406269,Mt,Ministry of Commerce TradeStat (HS 27011920)
 imports_m:Thermal,2026-09,11.073531,Mt,Ministry of Commerce TradeStat (HS 27011920)
+imports_m:Thermal,2026-10,13.758267,Mt,Ministry of Commerce TradeStat (HS 27011920)
 imports_m:Total,2017-01,14.069982,Mt,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
 imports_m:Total,2017-02,14.127106,Mt,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
 imports_m:Total,2017-03,16.46049,Mt,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
@@ -8779,6 +8785,7 @@ imports_m:Total,2026-06,19.201008,Mt,Ministry of Commerce TradeStat (HS 2701)
 imports_m:Total,2026-07,24.543588,Mt,Ministry of Commerce TradeStat (HS 2701)
 imports_m:Total,2026-08,18.139049,Mt,Ministry of Commerce TradeStat (HS 2701)
 imports_m:Total,2026-09,17.800754,Mt,Ministry of Commerce TradeStat (HS 2701)
+imports_m:Total,2026-10,20.655188,Mt,Ministry of Commerce TradeStat (HS 2701)
 imports_usd_m:Anthracite,2017-01,16.54,USD mn,Ministry of Commerce TradeStat (HS 27011100) [year-earlier column]
 imports_usd_m:Anthracite,2017-02,9.32,USD mn,Ministry of Commerce TradeStat (HS 27011100) [year-earlier column]
 imports_usd_m:Anthracite,2017-03,22.11,USD mn,Ministry of Commerce TradeStat (HS 27011100) [year-earlier column]
@@ -8896,6 +8903,7 @@ imports_usd_m:Anthracite,2026-06,25.02,USD mn,Ministry of Commerce TradeStat (HS
 imports_usd_m:Anthracite,2026-07,24.22,USD mn,Ministry of Commerce TradeStat (HS 27011100)
 imports_usd_m:Anthracite,2026-08,33.64,USD mn,Ministry of Commerce TradeStat (HS 27011100)
 imports_usd_m:Anthracite,2026-09,55.76,USD mn,Ministry of Commerce TradeStat (HS 27011100)
+imports_usd_m:Anthracite,2026-10,35.55,USD mn,Ministry of Commerce TradeStat (HS 27011100)
 imports_usd_m:Coke,2017-01,59.24,USD mn,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
 imports_usd_m:Coke,2017-02,56.99,USD mn,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
 imports_usd_m:Coke,2017-03,64.98,USD mn,Ministry of Commerce TradeStat (HS 2704) [year-earlier column]
@@ -9013,6 +9021,7 @@ imports_usd_m:Coke,2026-06,138.59,USD mn,Ministry of Commerce TradeStat (HS 2704
 imports_usd_m:Coke,2026-07,166.82,USD mn,Ministry of Commerce TradeStat (HS 2704)
 imports_usd_m:Coke,2026-08,180.95,USD mn,Ministry of Commerce TradeStat (HS 2704)
 imports_usd_m:Coke,2026-09,120.88,USD mn,Ministry of Commerce TradeStat (HS 2704)
+imports_usd_m:Coke,2026-10,237.11,USD mn,Ministry of Commerce TradeStat (HS 2704)
 imports_usd_m:Coking,2017-01,810.63,USD mn,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
 imports_usd_m:Coking,2017-02,821.87,USD mn,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
 imports_usd_m:Coking,2017-03,690.81,USD mn,Ministry of Commerce TradeStat (HS 27011910) [year-earlier column]
@@ -9130,6 +9139,7 @@ imports_usd_m:Coking,2026-06,1053.44,USD mn,Ministry of Commerce TradeStat (HS 2
 imports_usd_m:Coking,2026-07,1229.65,USD mn,Ministry of Commerce TradeStat (HS 27011910)
 imports_usd_m:Coking,2026-08,992.07,USD mn,Ministry of Commerce TradeStat (HS 27011910)
 imports_usd_m:Coking,2026-09,959.45,USD mn,Ministry of Commerce TradeStat (HS 27011910)
+imports_usd_m:Coking,2026-10,1060.36,USD mn,Ministry of Commerce TradeStat (HS 27011910)
 imports_usd_m:Lignite,2017-07,0.01,USD mn,Ministry of Commerce TradeStat (HS 2702) [year-earlier column]
 imports_usd_m:Lignite,2018-03,0.01,USD mn,Ministry of Commerce TradeStat (HS 2702)
 imports_usd_m:Lignite,2018-06,0.01,USD mn,Ministry of Commerce TradeStat (HS 2702)
@@ -9194,6 +9204,7 @@ imports_usd_m:Lignite,2026-05,0.12,USD mn,Ministry of Commerce TradeStat (HS 270
 imports_usd_m:Lignite,2026-06,0.06,USD mn,Ministry of Commerce TradeStat (HS 2702)
 imports_usd_m:Lignite,2026-07,0.13,USD mn,Ministry of Commerce TradeStat (HS 2702)
 imports_usd_m:Lignite,2026-09,0.03,USD mn,Ministry of Commerce TradeStat (HS 2702)
+imports_usd_m:Lignite,2026-10,0.03,USD mn,Ministry of Commerce TradeStat (HS 2702)
 imports_usd_m:Other,2017-01,92.39,USD mn,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
 imports_usd_m:Other,2017-02,79.6,USD mn,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
 imports_usd_m:Other,2017-03,76.57,USD mn,Ministry of Commerce TradeStat (HS 27011990) [year-earlier column]
@@ -9311,6 +9322,7 @@ imports_usd_m:Other,2026-06,324.68,USD mn,Ministry of Commerce TradeStat (HS 270
 imports_usd_m:Other,2026-07,262.82,USD mn,Ministry of Commerce TradeStat (HS 27011990)
 imports_usd_m:Other,2026-08,292.39,USD mn,Ministry of Commerce TradeStat (HS 27011990)
 imports_usd_m:Other,2026-09,297.44,USD mn,Ministry of Commerce TradeStat (HS 27011990)
+imports_usd_m:Other,2026-10,339.59,USD mn,Ministry of Commerce TradeStat (HS 27011990)
 imports_usd_m:Thermal,2017-01,646.04,USD mn,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
 imports_usd_m:Thermal,2017-02,658.38,USD mn,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
 imports_usd_m:Thermal,2017-03,764.17,USD mn,Ministry of Commerce TradeStat (HS 27011920) [year-earlier column]
@@ -9428,6 +9440,7 @@ imports_usd_m:Thermal,2026-06,1230.93,USD mn,Ministry of Commerce TradeStat (HS 
 imports_usd_m:Thermal,2026-07,1318.61,USD mn,Ministry of Commerce TradeStat (HS 27011920)
 imports_usd_m:Thermal,2026-08,1051.6,USD mn,Ministry of Commerce TradeStat (HS 27011920)
 imports_usd_m:Thermal,2026-09,1068.12,USD mn,Ministry of Commerce TradeStat (HS 27011920)
+imports_usd_m:Thermal,2026-10,1382.75,USD mn,Ministry of Commerce TradeStat (HS 27011920)
 imports_usd_m:Total,2017-01,1612.01,USD mn,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
 imports_usd_m:Total,2017-02,1585.15,USD mn,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
 imports_usd_m:Total,2017-03,1638.48,USD mn,Ministry of Commerce TradeStat (HS 2701) [year-earlier column]
@@ -9545,6 +9558,7 @@ imports_usd_m:Total,2026-06,2634.34,USD mn,Ministry of Commerce TradeStat (HS 27
 imports_usd_m:Total,2026-07,2878.74,USD mn,Ministry of Commerce TradeStat (HS 2701)
 imports_usd_m:Total,2026-08,2392.26,USD mn,Ministry of Commerce TradeStat (HS 2701)
 imports_usd_m:Total,2026-09,2414.67,USD mn,Ministry of Commerce TradeStat (HS 2701)
+imports_usd_m:Total,2026-10,2866.32,USD mn,Ministry of Commerce TradeStat (HS 2701)
 ks_domestic_fytd:Total,2026-08,303.2,Mt,"Koyla Shakti, Ministry of Coal (koylashakti.coal.gov.in)"
 ks_domestic_fytd:Total,2026-09,371.06,Mt,"Koyla Shakti, Ministry of Coal (koylashakti.coal.gov.in)"
 ks_domestic_fytd:Total,2026-10,447.49,Mt,"Koyla Shakti, Ministry of Coal (koylashakti.coal.gov.in)"
