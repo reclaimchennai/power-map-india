@@ -52,12 +52,13 @@ const ago30 = last && near(last.t - 30 * DAY);
 const peak = NAT.reduce((a, p) => (!a || p.stock > a.stock ? p : a), null);
 const lowSince = last && [...NAT].reverse().find(p => p.t < last.t - 20 * DAY && p.stock <= last.stock);   // last time it was this low
 const lowSinceD = last?.dreq && [...NAT].reverse().find(p => p.t < last.t - 20 * DAY && p.dreq != null && p.dreq <= last.dreq);
-// the lowest point of the last 90 days: when stock has climbed more than 5% above it, the story is the recovery from that low
-const recentLow = last?.dreq && NAT.filter(p => p.t > last.t - 90 * DAY && p.dreq != null).reduce((a, p) => (!a || p.dreq < a.dreq ? p : a), null);
-const recovering = !!(recentLow && last.dreq > recentLow.dreq * 1.05);
+const yearPeak = last && NAT.filter(p => p.t > last.t - 365 * DAY).reduce((a, p) => (!a || p.stock > a.stock ? p : a), null);
+// the lowest point since the year's peak (not a rolling window: the low would drop out of it and a later, higher day would be named instead).
+// The story is a recovery while stock is more than 5% above that low and not falling again over the last 30 days.
+const recentLow = last?.dreq && NAT.filter(p => p.t >= yearPeak.t && p.dreq != null).reduce((a, p) => (!a || p.dreq < a.dreq ? p : a), null);
+const recovering = !!(recentLow && last.dreq > recentLow.dreq * 1.05 && (!ago30 || last.stock >= ago30.stock));
 const lowOfLow = recovering && [...NAT].reverse().find(p => p.t < recentLow.t - 20 * DAY && p.dreq != null && p.dreq <= recentLow.dreq);
 const in2021 = p => p && new Date(p.t).getUTCFullYear() === 2021;
-const yearPeak = last && NAT.filter(p => p.t > last.t - 365 * DAY).reduce((a, p) => (!a || p.stock > a.stock ? p : a), null);
 // CEA widened the daily report on 14 Nov 2021 (no-linkage, coal-block and imported-coal plants): a step in the totals, not in stocks
 const BREAKS = [{ t: tOf('2021-11-14'), label: 'Report widened' }];
 

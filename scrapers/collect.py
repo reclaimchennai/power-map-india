@@ -17,6 +17,7 @@ Each source runs on its own cadence (tracked in scrape_log), so a 15-minute time
   coal_rakes     every 6 h       coal trains loaded per day by CIL subsidiary (CIL Rakes Data, FOIS), via Playwright
   gem_coal       weekly          Global Energy Monitor coal mine and terminal trackers (CC BY 4.0)
   cwc_reservoirs daily           Central Water Commission weekly bulletin: live storage in 150+ reservoirs (hydro's fuel)
+  mstc_deep      every 6 h       discoms' short/medium-term power auctions: MW asked, allotted, price (MSTC DEEP portal)
   weather        every 60 min    Open-Meteo wind/cloud at thermal & RE sites (plume direction)
 then scripts/export_live.py writes web/data/live/*.json and scripts/export_coal.py web/data/coal/coal.json (atomic renames).
 """
@@ -222,6 +223,13 @@ def job_cwc():
     print("cwc_reservoirs", cwc_reservoirs.run())
 
 
+def job_deep():
+    if not due("mstc_deep", 6 * 60):
+        return
+    from scrapers import mstc_deep
+    print("mstc_deep", mstc_deep.run(limit=80))
+
+
 def job_weather():
     if not due("weather", 55):
         return
@@ -232,7 +240,7 @@ def job_weather():
 JOBS = [("sldc_peakdet", job_sldc), ("vidyut_pravah", job_vp), ("npp_merit", job_merit), ("nfms", job_nfms), ("npp_map", job_npp), ("npp_dgr", job_dgr),
         ("cea_coal", job_coal), ("coal_supply", job_coal_supply),
         ("cea_monthly", job_cea_monthly), ("coal_msg", job_coal_msg), ("ports_coal", job_ports_trade), ("gas_power", job_gas_power), ("coal_rakes", job_rakes), ("rail_freight", job_rail_freight), ("gem_coal", job_gem), ("cwc_reservoirs", job_cwc),
-        ("weather", job_weather)]
+        ("mstc_deep", job_deep), ("weather", job_weather)]
 
 
 def export():
@@ -241,6 +249,12 @@ def export():
     export_live.main()
     import export_coal
     export_coal.main()
+    try:  # /bids/ is separate from the map and coal data: a failure here must not stop them
+        import export_bids
+        export_bids.main()
+    except Exception as e:
+        log("export_bids", "error", str(e))
+        print("[export_bids] ERROR", e)
     try:  # never let the check stop an export
         import freshness
         freshness.main()

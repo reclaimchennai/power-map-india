@@ -14,6 +14,7 @@ CC BY 4.0, *except* the share-alike sources below, which keep their licence on a
 | TN SLDC / TANTRANSCO / TNPGCL / TNPCB / CPCB | Tamil Nadu grid statements, substation lists, thermal unit data, monitors | Government publications; attribute the source |
 | Central Water Commission | weekly reservoir bulletins | Government of India publication |
 | Ministry of Coal / Coal India / PPAC / DGCIS tradestat / ports | coal production, offtake, rakes, imports, port throughput, gas consumption | Government of India publications |
+| MSTC DEEP portal (for the Ministry of Power) | short- and medium-term power auction results | Publicly posted results; no open licence stated on the results page. Attribute MSTC / Ministry of Power and check their terms before reuse |
 | **OpenStreetMap** | transmission lines, substations, towers, wind turbines, solar arrays, plant footprints, mine pits (`data/geo/*grid*`, parts of mines) | **ODbL 1.0**, (c) OpenStreetMap contributors. Derived databases must stay ODbL and credit OSM. |
 | **Global Energy Monitor** | Global Coal Mine Tracker, coal terminals (`gem_coal_*`) | **CC BY 4.0**, attribute Global Energy Monitor |
 | **Wikipedia / Wikidata** | some descriptive text and facts in the TN dossier and supply-chain notes | **CC BY-SA 4.0** (Wikidata CC0) |

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Power Bids | What Tamil Nadu Pays for Evening Electricity</title>
+<meta name="description" content="Every short-term power auction by Tamil Nadu and India's other electricity buyers. How much power each asked for, how much it was allotted, and at what price.">
+<meta name="theme-color" content="#f4f1ea">
+<meta name="color-scheme" content="light dark">
+<script>
+  try { if (localStorage.getItem('pw-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) { /* private mode */ }
+</script>
+<link rel="icon" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Pixelify+Sans:wght@600;700&display=swap">
+<link rel="stylesheet" href="../coal/coal.css?v=3">
+<link rel="stylesheet" href="bids.css?v=3">
+<link rel="canonical" href="https://power.reclaimchennai.city/bids/">
+<meta property="og:title" content="Power Bids | What Tamil Nadu Pays for Evening Electricity">
+<meta property="og:description" content="Every short-term power auction by Tamil Nadu and India's other electricity buyers. How much power each asked for, how much it was allotted, and at what price.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reclaim Chennai">
+<meta property="og:url" content="https://power.reclaimchennai.city/bids/">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<header class="bar">
+  <a class="back" href="../"><svg class="i sm" aria-hidden="true"><use href="../icons.svg?v=2#back"/></svg>Power map</a>
+  <span class="brand">Power Bids</span>
+  <button id="theme" class="icon-btn" type="button" aria-pressed="false" title="Dark mode" aria-label="Dark mode"></button>
+</header>
+<main>
+  <section class="hero">
+    <p class="kicker">India · short-term power auctions</p>
+    <h1 id="title">What does Tamil Nadu pay for evening power?</h1>
+    <p class="lede" id="lede">Loading the auction results…</p>
+  </section>
+  <div class="filters controls">
+    <label for="buyer">Buyer</label><select id="buyer"></select>
+    <div class="ranges" id="slot" role="group" aria-label="Hours of the day"></div>
+  </div>
+  <section class="rates kpis" id="kpis" aria-label="Latest auction"></section>
+  <section class="block">
+    <h2><svg class="i sm" aria-hidden="true"><use href="../icons.svg?v=2#coins"/></svg>Price at each auction</h2>
+    <p class="note" id="price-note"></p>
+    <div class="key"><span><i class="dot"></i>average price</span><span><i class="rng"></i>lowest to highest accepted</span></div>
+    <div class="chart" id="c-price"></div>
+  </section>
+  <section class="block">
+    <h2><svg class="i sm" aria-hidden="true"><use href="../icons.svg?v=2#bolt"/></svg>Asked for and allotted</h2>
+    <p class="note" id="mw-note"></p>
+    <div class="key"><span><i class="ask"></i>MW asked for</span><span><i class="got"></i>MW allotted</span></div>
+    <div class="chart" id="c-mw"></div>
+  </section>
+  <section class="block">
+    <h2><svg class="i sm" aria-hidden="true"><use href="../icons.svg?v=2#list"/></svg>Every request</h2>
+    <p class="note" id="t-note"></p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table of requests"><table class="plants" id="reqs">
+      <thead><tr><th scope="col">Auction</th><th scope="col">Delivery</th><th scope="col" class="num">Asked, MW</th><th scope="col" class="num">Allotted, MW</th><th scope="col" class="num wide">Share</th><th scope="col" class="num">Average, ₹</th><th scope="col" class="num wide">Range, ₹</th></tr></thead>
+      <tbody></tbody></table></div>
+    <button id="more" class="more-btn" type="button" hidden></button>
+  </section>
+  <section class="block">
+    <h2><svg class="i sm" aria-hidden="true"><use href="../icons.svg?v=2#calendar"/></svg>Auctions still to come</h2>
+    <div id="upcoming"></div>
+  </section>
+  <footer class="sources" id="sources"></footer>
+</main>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script type="module" src="bids.js?v=2"></script>
+</body>
+</html>

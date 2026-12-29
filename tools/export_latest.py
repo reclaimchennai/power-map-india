@@ -13,6 +13,7 @@ history). These files are plain text in a stable order, so a day's commit is onl
   coal_supply_monthly.csv        every monthly series in coal_supply (production, dispatch, rakes, ports, imports, gas...)
   reservoirs_weekly.csv          all-India and regional reservoir storage (CWC, 2015 on)
   rail_loading_daily.csv         Indian Railways loading by commodity, Mt (FOIS RailSAHAY, 2026-11-21 on)
+  power_auctions.csv             short/medium-term power auctions by discoms: MW asked, allotted, price (MSTC DEEP, 2016 on)
 """
 import argparse, csv, sqlite3
 from datetime import datetime, timezone
@@ -79,6 +80,15 @@ def main():
             SELECT day, cmdt, d_mt, w7_mt, mtd_mt, ytd_mt FROM rail_loading_snap s
             WHERE last_seen = (SELECT max(last_seen) FROM rail_loading_snap t WHERE t.day = s.day AND t.cmdt = s.cmdt)
             ORDER BY day, cmdt""", ["date", "commodity", "loaded_mt", "last_7_days_mt", "month_to_date_mt", "fy_to_date_mt"]))
+    if con.execute("SELECT 1 FROM sqlite_master WHERE name='deep_events'").fetchone():
+        done.append(dump(con, "power_auctions.csv", """
+            SELECT substr(auction_start, 1, 10), ref, buyer, term, sl, delivery_point, from_date, to_date, slot_from, slot_to, qty_mw,
+                   round(coalesce(sum(allotted_mw), 0), 1), round(sum(allotted_mw * accepted_price) / nullif(sum(allotted_mw), 0), 3),
+                   min(CASE WHEN allotted_mw > 0 THEN accepted_price END), max(CASE WHEN allotted_mw > 0 THEN accepted_price END)
+            FROM deep_events JOIN deep_requisitions USING (portal, event_id) LEFT JOIN deep_bids USING (portal, event_id, sl)
+            GROUP BY portal, event_id, sl ORDER BY auction_start, event_id, sl""",
+            ["auction_date", "ref", "buyer", "term", "request", "delivery_point", "delivery_from", "delivery_to", "daily_from", "daily_to",
+             "asked_mw", "allotted_mw", "avg_price", "min_price", "max_price"]))
     con.close()
     lines = "\n".join(f"| [`{n}`]({n}) | {r:,} |" for n, r in done)
     (OUT / "README.md").write_text(
@@ -97,7 +107,10 @@ def main():
         "- `reservoirs_weekly`: CWC weekly bulletin totals (BCM and % of live capacity), dated by bulletin.\n"
         "- `rail_loading_daily`: Indian Railways freight loading by commodity group from FOIS RailSAHAY, million tonnes; `Coal and coke` "
         "is all coal on rail (Coal India, Singareni, captive and commercial mines, imports from ports). RailSAHAY has no history, so "
-        "the series starts 2026-11-21 (snapshotted hourly; dated the day loaded).\n")
+        "the series starts 2026-11-21 (snapshotted hourly; dated the day loaded).\n"
+        "- `power_auctions`: results of DEEP e-reverse auctions (MSTC, Ministry of Power), one row per request. MSTC prints no price unit; "
+        "Rs/kWh is inferred from the levels. The average is weighted by MW allotted. The same delivery month is often auctioned again, so do not "
+        "add requests up. An allotment is the auction outcome, not proof of a signed contract or of delivery.\n")
     for n, r in done:
         print(n, r)
 

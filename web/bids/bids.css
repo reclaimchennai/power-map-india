@@ -1,0 +1,28 @@
+/* Power Bids: additions to ../coal/coal.css (same tokens, cards and tables) */
+.controls{align-items:center;margin:14px 0}
+.controls label{font-weight:600}
+.controls select{max-width:100%;min-width:0}
+.controls .ranges{margin:0}
+.controls .ranges button{min-height:44px}
+.controls .ranges button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+.controls .ranges button:disabled{opacity:.45;cursor:not-allowed}
+.key .dot,.key .ask,.key .got{width:11px;height:11px}
+.key .dot{background:var(--coal);border-radius:50%}
+.key .rng{width:3px;height:14px;background:var(--coal);opacity:.4}
+.key .ask{background:var(--cell);border:1.5px solid var(--axis)}
+.key .got{background:var(--stock)}
+.chart rect.ask{fill:var(--cell);stroke:var(--axis);stroke-width:1.5}
+.chart rect.got{fill:var(--stock)}
+.chart .rng{stroke:var(--coal);stroke-width:4;opacity:.35}
+.chart .dot{fill:var(--coal);stroke:var(--panel);stroke-width:1.5}
+.chart .band{fill:transparent}
+.chart .band:hover,.chart .band:focus{fill:var(--text);fill-opacity:.07;outline:none}
+.chart .none{fill:var(--text-2);font-size:12px}
+#c-price,#c-mw{min-height:0}
+#reqs tr.none td{color:var(--text-2)}
+#reqs th{cursor:default}
+#reqs td.nm b{white-space:nowrap}
+@media (max-width:640px){#reqs td.nm b{white-space:normal}#reqs{min-width:0;font-size:12.5px}#reqs .wide{display:none}#reqs th,#reqs td{padding:7px 3px}#reqs th{white-space:normal;vertical-align:bottom;letter-spacing:0;font-size:10.5px}#reqs td.nm small{font-size:11px}}
+.more-btn{margin-top:10px;min-height:44px;padding:4px 14px;border:2px solid var(--edge);background:var(--cell);font-weight:600;cursor:pointer}
+.up{margin:0;padding-left:18px}
+.up li{margin:4px 0}

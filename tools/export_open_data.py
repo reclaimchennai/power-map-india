@@ -24,6 +24,7 @@ DB_THEMES = {
     "gas": ["gas_plants_monthly", "gas_plants_annual"],
     "hydro": ["cwc_reservoir_weekly"],
     "tn_grid": ["sldc_versions", "sldc_rows", "tn_generation_mix", "tn_district", "vp_blocks"],
+    "procurement": ["deep_events", "deep_requisitions", "deep_bids"],
     "power_quality": ["nfms_state", "nfms_city", "nfms_national"],
 }
 TABLE_DOC = {
@@ -50,6 +51,9 @@ TABLE_DOC = {
     "tn_generation_mix": "Tamil Nadu daily generation mix by section/item.",
     "tn_district": "Tamil Nadu district-wise capacity/generation tables.",
     "vp_blocks": "Vidyut Pravah 15-minute demand/exchange/price per state (rolling latest day).",
+    "deep_events": "DEEP e-reverse auctions for short/medium-term power (MSTC): one row per auction, with buyer and time.",
+    "deep_requisitions": "What each DEEP auction asked for: MW, delivery dates, daily hours, delivery point.",
+    "deep_bids": "Accepted offers per DEEP request: MW booked and allotted, price as published (no unit printed; Rs/kWh inferred). Sellers are not named.",
     "nfms_state": "National Feeder Monitoring System: hours of supply and feeder integration per state.",
     "nfms_city": "NFMS reliability (SAIFI/SAIDI) per city/discom/month.",
     "nfms_national": "NFMS national snapshot (payload is JSON text).",

@@ -37,6 +37,7 @@ CHECKS = [
     ("cwc", "CWC reservoir bulletin", "day", "SELECT max(date) FROM cwc_reservoir_weekly", 10),
     ("merit", "NPP merit order (all India, live)", "ts", "SELECT max(ts) FROM merit_rt", 0.25),
     ("vp", "Vidyut Pravah demand (live)", "ts", "SELECT max(ts) FROM vp_blocks", 0.25),
+    ("deep", "Power auctions by discoms (MSTC DEEP)", "ts", "SELECT max(ts) FROM scrape_log WHERE source='mstc_deep' AND status='ok'", 1),
     ("moc_monthly", "Ministry of Coal monthly statistics", "month", "SELECT max(period) FROM coal_supply WHERE series='prod_m:Total'", 45),
     ("cea_monthly", "CEA monthly coal report", "month", "SELECT max(period) FROM coal_supply WHERE series='cea_rcpt_m:Total'", 75),
     ("imports", "Coal imports (TradeStat / Koyla Shakti)", "month",

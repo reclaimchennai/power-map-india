@@ -67,9 +67,12 @@ def draw(dpi):
     peak = max(NAT, key=lambda q: q["stock_mt"])
     low_since_d = next((q for q in reversed(NAT) if q["t"] < last["t"] - timedelta(days=20) and q["dreq"] is not None
                         and last["dreq"] is not None and q["dreq"] <= last["dreq"]), None)
-    # lowest point of the last 90 days; once stock is more than 5% above it, the dek tells the recovery from that low
-    recent_low = min((q for q in NAT if q["t"] > last["t"] - timedelta(days=90) and q["dreq"] is not None), key=lambda q: q["dreq"], default=None)
-    recovering = bool(recent_low and last["dreq"] is not None and last["dreq"] > recent_low["dreq"] * 1.05)
+    # lowest point since the year's peak (same rule as web/coal/coal.js); more than 5% above it and not falling again over
+    # 30 days, the dek tells the recovery from that low
+    year_peak = max((q for q in NAT if q["t"] > last["t"] - timedelta(days=365)), key=lambda q: q["stock_mt"])
+    recent_low = min((q for q in NAT if q["t"] >= year_peak["t"] and q["dreq"] is not None), key=lambda q: q["dreq"], default=None)
+    recovering = bool(recent_low and last["dreq"] is not None and last["dreq"] > recent_low["dreq"] * 1.05
+                      and (not ago30 or last["stock_mt"] >= ago30["stock_mt"]))
     low_of_low = recovering and next((q for q in reversed(NAT) if q["t"] < recent_low["t"] - timedelta(days=20) and q["dreq"] is not None
                                        and q["dreq"] <= recent_low["dreq"]), None)
     rec_low = min((q for q in NAT if q["dreq"] is not None), key=lambda q: q["dreq"])

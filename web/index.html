@@ -72,6 +72,7 @@
     <p class="sub">Every power station, line and substation, with live output.</p>
     <a class="guide-link" href="guide.html"><svg class="i sm" aria-hidden="true"><use href="icons.svg?v=2#info"/></svg>Guide</a>
     <a class="guide-link" href="coal/"><svg class="i sm" aria-hidden="true"><use href="icons.svg?v=2#coal"/></svg>Coal Tracker</a>
+    <a class="guide-link" href="bids/"><svg class="i sm" aria-hidden="true"><use href="icons.svg?v=2#coins"/></svg>Power Bids</a>
   </header>
 
   <div id="panel-body">
@@ -88,6 +89,18 @@
       <div id="tn-mix" class="mix" role="img"></div>
       <div class="legend" id="tn-legend"></div>
       <p class="note fine" id="tn-note"></p>
+      <p class="note" id="tn-bids" hidden></p>
+      <script type="module">
+        // latest evening-power auction (scripts/export_bids.py)
+        const b = await fetch('data/bids/tn.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+        if (b) {
+          const p = document.getElementById('tn-bids'), n = v => Math.round(v).toLocaleString('en-IN');
+          const d = new Date(b.date + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+          p.textContent = `Evening power auction, ${d}: asked for ${n(b.asked)} MW, allotted ${n(b.allotted)} MW${b.price ? ` at an average of ₹${b.price.toFixed(2)} a unit` : ''}. `;
+          p.append(Object.assign(document.createElement('a'), { href: 'bids/', textContent: 'All power bids' }));
+          p.hidden = false;
+        }
+      </script>
       <div id="tn-today" class="sp-list"></div>
       <div id="tn-readings" class="sp-list"></div>
       <details class="more"><summary><svg class="i sm" aria-hidden="true"><use href="icons.svg?v=2#list"/></svg>Every line of the SLDC statement</summary><div id="tn-table"></div></details>
