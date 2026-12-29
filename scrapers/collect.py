@@ -105,34 +105,49 @@ def job_dgr():
         print("dgr", d, len(rows))
 
 
+def coal_day_plants(day):
+    con = connect()
+    n = con.execute("SELECT count(*) FROM coal_plants_daily WHERE date=?", (day.isoformat(),)).fetchone()[0]
+    con.close()
+    return n
+
+
 def job_coal():
     from scrapers import cea_coal
-    # keyed on the database, not the downloaded file: a pass killed between download and save (30 Oct 2026) left the PDF
-    # on disk and the day was never parsed
+    # Keyed on the database, not the downloaded file, and on a full day: CEA sometimes posts a cut-down or partial report
+    # first and replaces it at the same address (17 and 19 Dec 2026). A day short of FULL stations is downloaded again on
+    # every pass of its first day and then every 6 h, until the lookback ends; one unreadable report never blocks the rest.
+    FULL = 150
     for back in range(0, LOOKBACK + 1):
         day = date.today() - timedelta(days=back)
-        if have("coal_plants_daily", "date", day.isoformat()):
-            continue
+        n = coal_day_plants(day)
         p = DL / f"dailyCoal1-{day:%Y-%m-%d}.pdf"
-        if not (p.exists() and p.read_bytes().startswith(b"%PDF")):
-            url = f"https://npp.gov.in/public-reports/cea/daily/fuel/{day:%d-%m-%Y}/dailyCoal1-{day:%Y-%m-%d}.pdf"
-            try:
-                data = get(url)
-                if not data.startswith(b"%PDF"):
-                    raise ValueError("not a pdf")
-            except requests.RequestException as e:
-                if not isinstance(e, requests.HTTPError):
-                    print("coal", day, "unreachable, retry next pass:", e)
-                    break
-                print("coal", day, "not yet:", e)
-                continue
-            except ValueError as e:
-                print("coal", day, "not yet:", e)
-                continue
-            p.write_bytes(data)
-        d, rows = cea_coal.parse_pdf(p)
-        cea_coal.save(d, rows)
-        log("cea_coal", "ok", f"{d}: {len(rows)} plants")
+        if n >= FULL or (back > 1 and p.exists() and time.time() - p.stat().st_mtime < 6 * 3600):
+            continue
+        url = f"https://npp.gov.in/public-reports/cea/daily/fuel/{day:%d-%m-%Y}/dailyCoal1-{day:%Y-%m-%d}.pdf"
+        try:
+            data = get(url)
+        except requests.HTTPError as e:
+            print("coal", day, "not yet:", e)
+            continue
+        except requests.RequestException as e:
+            print("coal", day, "unreachable, retry next pass:", e)
+            break
+        if not data.startswith(b"%PDF"):
+            print("coal", day, "not yet: not a pdf")
+            continue
+        p.write_bytes(data)
+        try:
+            d, rows = cea_coal.parse_pdf(p)
+            if d != day.isoformat():
+                raise ValueError(f"report date {d}")
+        except Exception as e:
+            log("cea_coal", "error", f"{day}: unreadable report, will download again: {e}")
+            print("coal", day, "unreadable:", e)
+            continue
+        if len(rows) > n:
+            cea_coal.save(d, rows)
+            log("cea_coal", "ok" if len(rows) >= FULL else "info", f"{d}: {len(rows)} plants" + ("" if len(rows) >= FULL else " (partial report)"))
         print("coal", d, len(rows))
 
 

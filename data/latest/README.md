@@ -4,7 +4,7 @@ Updated 2026-12-29 (UTC) from the live collector. Plain CSV, one row per day / w
 
 | File | Rows |
 |---|---|
-| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,002 |
+| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,004 |
 | [`coal_rakes_daily.csv`](coal_rakes_daily.csv) | 14,044 |
 | [`coal_production_daily.csv`](coal_production_daily.csv) | 10,969 |
 | [`coal_supply_monthly.csv`](coal_supply_monthly.csv) | 15,812 |
