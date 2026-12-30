@@ -1,16 +1,16 @@
 # Latest daily series
 
-Updated 2026-12-29 (UTC) from the live collector. Plain CSV, one row per day / week / month, sorted, so each day's commit shows only the new rows. Full tables in CSV.gz / Parquet and the whole SQLite database: the [`data-latest` release](https://github.com/reclaimchennai/power-map-india/releases/tag/data-latest), refreshed daily.
+Updated 2026-12-30 (UTC) from the live collector. Plain CSV, one row per day / week / month, sorted, so each day's commit shows only the new rows. Full tables in CSV.gz / Parquet and the whole SQLite database: the [`data-latest` release](https://github.com/reclaimchennai/power-map-india/releases/tag/data-latest), refreshed daily.
 
 | File | Rows |
 |---|---|
-| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,004 |
-| [`coal_rakes_daily.csv`](coal_rakes_daily.csv) | 14,044 |
-| [`coal_production_daily.csv`](coal_production_daily.csv) | 10,969 |
-| [`coal_supply_monthly.csv`](coal_supply_monthly.csv) | 15,812 |
+| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,005 |
+| [`coal_rakes_daily.csv`](coal_rakes_daily.csv) | 14,052 |
+| [`coal_production_daily.csv`](coal_production_daily.csv) | 10,978 |
+| [`coal_supply_monthly.csv`](coal_supply_monthly.csv) | 15,859 |
 | [`reservoirs_weekly.csv`](reservoirs_weekly.csv) | 4,749 |
-| [`rail_loading_daily.csv`](rail_loading_daily.csv) | 342 |
-| [`power_auctions.csv`](power_auctions.csv) | 7,436 |
+| [`rail_loading_daily.csv`](rail_loading_daily.csv) | 351 |
+| [`power_auctions.csv`](power_auctions.csv) | 7,500 |
 
 - `coal_stock_national_daily`: CEA Daily Coal Stock Report summed over operating plants. `days_of_coal_at_requirement` = stock of plants that state a requirement ÷ that daily requirement (85% PLF), comparable across the whole record. CEA widened the report on 2021-11-14 (about 27 more plants). Receipt from 2021-09, consumption from 2021-11. Rows with an obvious typo (over 3 Mt and four times the plant's normative stock) are left out.
 - `coal_rakes_daily`: CIL's Rakes Data page (FOIS); CIL is the sum of its subsidiaries. Loaded from 2022-03-27.
