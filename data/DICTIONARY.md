@@ -39,7 +39,7 @@ NPCIL nuclear units: type, capacity, commercial operation, cumulative generation
 ### `generation/npp_station_daily`
 NPP per-station daily generation: programme vs actual (MU), same day last year, FY cumulative.
 
-8,592 rows
+26,313 rows
 
 | column | type |
 |---|---|
@@ -58,7 +58,7 @@ NPP per-station daily generation: programme vs actual (MU), same day last year, 
 ### `generation/npp_state_daily`
 NPP per-state daily generation totals.
 
-544 rows
+1,666 rows
 
 | column | type |
 |---|---|
@@ -74,7 +74,7 @@ NPP per-state daily generation totals.
 ### `generation/dgr_stations`
 CEA Daily Generation Report (DGR) per station and day: capacity, programme/actual MU, YTD, coal stock days, outage MW.
 
-239,699 rows
+282,944 rows
 
 | column | type |
 |---|---|
@@ -132,7 +132,7 @@ MERIT state-wise daily energy by source.
 ### `generation/merit_rt`
 MERIT India near-real-time generation by source (MW) time series.
 
-981,785 rows
+1,240,624 rows
 
 | column | type |
 |---|---|
@@ -169,7 +169,7 @@ NPP installed capacity by source per state (payload is JSON text).
 ### `coal/coal_plants_daily`
 CEA daily coal stock report per thermal plant: stock (indigenous/import), days of stock, receipt, consumption, critical flag.
 
-476,270 rows
+489,405 rows
 
 | column | type |
 |---|---|
@@ -197,7 +197,7 @@ CEA daily coal stock report per thermal plant: stock (indigenous/import), days o
 ### `coal/coal_plants_monthly`
 CEA monthly coal receipts and consumption per plant by source (CIL, SCCL, captive, e-auction, import).
 
-24,199 rows
+24,770 rows
 
 | column | type |
 |---|---|
@@ -226,7 +226,7 @@ CEA monthly coal receipts and consumption per plant by source (CIL, SCCL, captiv
 ### `coal/coal_import_power_monthly`
 Imported coal receipts of power plants by month and entity.
 
-6,252 rows
+6,352 rows
 
 | column | type |
 |---|---|
@@ -241,7 +241,7 @@ Imported coal receipts of power plants by month and entity.
 ### `coal/coal_supply`
 Generic supply-chain time series: '<measure>:<entity>' (coal production/despatch/offtake, rakes, ports, imports, gas, ...).
 
-143,459 rows
+153,433 rows
 
 | column | type |
 |---|---|
@@ -262,6 +262,22 @@ Coal India key statistics snapshots.
 | `key` | str |
 | `value` | str |
 | `ts` | str |
+
+### `coal/rail_loading_snap`
+Indian Railways freight loading by commodity (FOIS RailSAHAY), as snapshotted: day, 7-day, month and year to date, million tonnes.
+
+404 rows
+
+| column | type |
+|---|---|
+| `first_seen` | str |
+| `last_seen` | str |
+| `day` | str |
+| `cmdt` | str |
+| `d_mt` | float64 |
+| `w7_mt` | float64 |
+| `mtd_mt` | float64 |
+| `ytd_mt` | float64 |
 
 ### `gas/gas_plants_monthly`
 CEA monthly gas supply and generation per gas-based plant (to 2025-05).
@@ -330,7 +346,7 @@ CEA annual gas consumption per gas-based plant.
 ### `hydro/cwc_reservoir_weekly`
 CWC weekly reservoir storage bulletin per reservoir (live storage, level, % of capacity, normal).
 
-72,370 rows
+73,972 rows
 
 | column | type |
 |---|---|
@@ -355,7 +371,7 @@ CWC weekly reservoir storage bulletin per reservoir (live storage, level, % of c
 ### `tn_grid/sldc_versions`
 Tamil Nadu SLDC instantaneous statement: one row per issued version (peaks, minimum, frequency).
 
-17 rows
+88 rows
 
 | column | type |
 |---|---|
@@ -379,7 +395,7 @@ Tamil Nadu SLDC instantaneous statement: one row per issued version (peaks, mini
 ### `tn_grid/sldc_rows`
 Tamil Nadu SLDC statement rows per source (capacity, lighting-peak/min/morning MW, MU).
 
-799 rows
+4,136 rows
 
 | column | type |
 |---|---|
@@ -426,7 +442,7 @@ Tamil Nadu district-wise capacity/generation tables.
 ### `tn_grid/vp_blocks`
 Vidyut Pravah 15-minute demand/exchange/price per state (rolling latest day).
 
-19,814 rows
+75,589 rows
 
 | column | type |
 |---|---|
@@ -440,10 +456,79 @@ Vidyut Pravah 15-minute demand/exchange/price per state (rolling latest day).
 | `price` | float64 |
 | `price_yday` | float64 |
 
+### `procurement/deep_events`
+DEEP e-reverse auctions for short/medium-term power (MSTC): one row per auction, with buyer and time.
+
+1,064 rows
+
+| column | type |
+|---|---|
+| `event_id` | int64 |
+| `portal` | str |
+| `term` | str |
+| `ref` | str |
+| `buyer` | str |
+| `fy` | str |
+| `auction_start` | str |
+| `auction_end` | str |
+| `n_requisitions` | int64 |
+| `n_bids` | int64 |
+| `fetched` | str |
+
+### `procurement/deep_requisitions`
+What each DEEP auction asked for: MW, delivery dates, daily hours, delivery point.
+
+7,524 rows
+
+| column | type |
+|---|---|
+| `portal` | str |
+| `event_id` | int64 |
+| `sl` | int64 |
+| `requisition` | str |
+| `delivery_point` | str |
+| `qty_mw` | float64 |
+| `from_date` | str |
+| `to_date` | str |
+| `slot_from` | str |
+| `slot_to` | str |
+| `description` | str |
+
+### `procurement/deep_bids`
+Accepted offers per DEEP request: MW booked and allotted, price as published (no unit printed; Rs/kWh inferred). Sellers are not named.
+
+16,707 rows
+
+| column | type |
+|---|---|
+| `portal` | str |
+| `event_id` | int64 |
+| `sl` | int64 |
+| `seq` | int64 |
+| `booked_mw` | float64 |
+| `booked_price` | float64 |
+| `allotted_mw` | float64 |
+| `accepted_price` | float64 |
+| `bid_type` | str |
+
+### `procurement/deep_upcoming`
+DEEP auctions announced on the upgraded MSTC portal, with bid window and when the collector first and last saw them.
+
+51 rows
+
+| column | type |
+|---|---|
+| `ref` | str |
+| `buyer` | str |
+| `bid_start` | str |
+| `bid_end` | str |
+| `first_seen` | str |
+| `last_seen` | str |
+
 ### `power_quality/nfms_state`
 National Feeder Monitoring System: hours of supply and feeder integration per state.
 
-980 rows
+3,430 rows
 
 | column | type |
 |---|---|
@@ -466,7 +551,7 @@ National Feeder Monitoring System: hours of supply and feeder integration per st
 ### `power_quality/nfms_city`
 NFMS reliability (SAIFI/SAIDI) per city/discom/month.
 
-91 rows
+199 rows
 
 | column | type |
 |---|---|
@@ -480,7 +565,7 @@ NFMS reliability (SAIFI/SAIDI) per city/discom/month.
 ### `power_quality/nfms_national`
 NFMS national snapshot (payload is JSON text).
 
-28 rows
+98 rows
 
 | column | type |
 |---|---|

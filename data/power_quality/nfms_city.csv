@@ -90,3 +90,111 @@ month,state,discom,city,saifi,saidi
 2026-10,Tamil Nadu,TANGEDCO,Vellore,0.0,0.53
 2026-10,Andhra Pradesh,APEPDCL,Visakhapatnam,0.115,4.34
 2026-10,Andhra Pradesh,APCPDCL,Vijayawada,0.53,11.74
+2026-11,Gujarat,TPLAHMD,Ahmedabad,0.003,0.05
+2026-11,Gujarat,UGVCL,Ahmedabad,0.0,0.0
+2026-11,Rajasthan,JVVNL,Alwar,1.379,205.11
+2026-11,Punjab,PSPCL,Amritsar,0.238,37.79
+2026-11,Himachal Pradesh,HPSEBL,Baddi,0.585,7.3
+2026-11,Chhattisgarh,CSPDCL,Bhilai City,0.355,5.83
+2026-11,Madhya Pradesh,MPMKVVCL,Bhopal,0.85,18.39
+2026-11,Meghalaya,MEPDCL,Byrnihat,2.34,407.08
+2026-11,Tamil Nadu,TANGEDCO,Chennai,0.231,5.47
+2026-11,Tamil Nadu,TANGEDCO,Coimbatore,0.126,9.86
+2026-11,Himachal Pradesh,HPSEBL,Damtal,2.834,152.59
+2026-11,Uttarakhand,UPCL,Dehradun,0.653,7.72
+2026-11,Delhi,BYPL,Delhi,0.027,1.09
+2026-11,Delhi,BRPL,Delhi,0.019,0.82
+2026-11,Madhya Pradesh,MPPKVVCL,Dewas City,1.115,43.38
+2026-11,Punjab,PSPCL,Derabassi,0.108,3.14
+2026-11,Tamil Nadu,TANGEDCO,Erode,0.033,1.5
+2026-11,Haryana,DHBVNL,Faridabad,0.353,10.77
+2026-11,Haryana,DHBVNL,Gurugram-Ii,0.595,19.52
+2026-11,Madhya Pradesh,MPMKVVCL,Gwalior,1.142,28.27
+2026-11,Madhya Pradesh,MPPKVVCL,Indore City,1.385,35.12
+2026-11,Rajasthan,JVVNL,Jaipur,0.395,47.49
+2026-11,Punjab,PSPCL,Jalandhar,0.535,52.21
+2026-11,Gujarat,PGVCL,Jamnagar,0.0,0.0
+2026-11,Rajasthan,JDVVNL,Jodhpur,1.504,37.73
+2026-11,Madhya Pradesh,MPPOKVVCL,Jabalpur Cc,1.777,38.64
+2026-11,Himachal Pradesh,HPSEBL,Kala Amb,0.172,2.99
+2026-11,Uttarakhand,UPCL,Kashipur,1.007,36.98
+2026-11,Chhattisgarh,CSPDCL,Korba City,0.0,0.0
+2026-11,Punjab,PSPCL,Khanna,0.055,12.95
+2026-11,Punjab,PSPCL,Ludhiana,1.616,136.92
+2026-11,Tamil Nadu,TANGEDCO,Madurai,0.033,0.69
+2026-11,Himachal Pradesh,HPSEBL,Nalagarh,0.347,67.91
+2026-11,Punjab,PSPCL,Nayanagal,1.0,248.0
+2026-11,Andhra Pradesh,APCPDCL,Ongole City,2.726,153.51
+2026-11,Himachal Pradesh,HPSEBL,Paonta,2.445,129.82
+2026-11,Himachal Pradesh,HPSEBL,Parwanoo,1.784,10.7
+2026-11,Punjab,PSPCL,Pathankot,0.0,0.0
+2026-11,Bihar,SBPDCL,Patna City,6.694,91.12
+2026-11,Chhattisgarh,CSPDCL,Raipur City,0.0,0.0
+2026-11,Gujarat,PGVCL,Rajkot,0.0,0.0
+2026-11,Uttarakhand,UPCL,Rishikesh,0.44,15.46
+2026-11,Tamil Nadu,TANGEDCO,Salem,0.054,0.84
+2026-11,Himachal Pradesh,HPSEBL,Sundernagar,3.467,55.56
+2026-11,Gujarat,DGVCL,Surat,0.0,0.0
+2026-11,Madhya Pradesh,MPPOKVVCL,Sagar City Dn,1.96,59.87
+2026-11,Tamil Nadu,TANGEDCO,Trichy,0.0,0.0
+2026-11,Tamil Nadu,TANGEDCO,Tuticorin,0.0,0.0
+2026-11,Rajasthan,AVVNL,Udaipur,1.024,56.12
+2026-11,Madhya Pradesh,MPPKVVCL,Ujjain City,1.803,116.22
+2026-11,Gujarat,MGVCL,Vadodara,0.0,0.0
+2026-11,Tamil Nadu,TANGEDCO,Vellore,0.071,2.74
+2026-11,Andhra Pradesh,APEPDCL,Visakhapatnam,1.235,34.04
+2026-11,Andhra Pradesh,APCPDCL,Vijayawada,0.115,10.76
+2026-12,Gujarat,TPLAHMD,Ahmedabad,0.019,0.5
+2026-12,Gujarat,UGVCL,Ahmedabad,0.31,13.18
+2026-12,Rajasthan,JVVNL,Alwar,0.283,12.78
+2026-12,Punjab,PSPCL,Amritsar,0.584,48.0
+2026-12,Himachal Pradesh,HPSEBL,Baddi,0.647,17.81
+2026-12,Chhattisgarh,CSPDCL,Bhilai City,0.185,4.7
+2026-12,Madhya Pradesh,MPMKVVCL,Bhopal,0.528,10.61
+2026-12,Meghalaya,MEPDCL,Byrnihat,5.993,511.07
+2026-12,Tamil Nadu,TANGEDCO,Chennai,0.024,0.44
+2026-12,Tamil Nadu,TANGEDCO,Coimbatore,0.096,8.16
+2026-12,Himachal Pradesh,HPSEBL,Damtal,2.386,79.14
+2026-12,Uttarakhand,UPCL,Dehradun,0.445,7.83
+2026-12,Delhi,BYPL,Delhi,0.021,0.8
+2026-12,Delhi,BRPL,Delhi,0.038,1.74
+2026-12,Madhya Pradesh,MPPKVVCL,Dewas City,0.472,18.28
+2026-12,Punjab,PSPCL,Derabassi,3.376,279.21
+2026-12,Tamil Nadu,TANGEDCO,Erode,0.0,0.0
+2026-12,Haryana,DHBVNL,Faridabad,0.242,8.83
+2026-12,Haryana,DHBVNL,Gurugram-Ii,0.432,11.27
+2026-12,Madhya Pradesh,MPMKVVCL,Gwalior,0.657,15.24
+2026-12,Madhya Pradesh,MPPKVVCL,Indore City,1.171,27.2
+2026-12,Rajasthan,JVVNL,Jaipur,0.262,38.24
+2026-12,Punjab,PSPCL,Jalandhar,0.806,85.61
+2026-12,Gujarat,PGVCL,Jamnagar,1.8,36.74
+2026-12,Rajasthan,JDVVNL,Jodhpur,0.954,18.61
+2026-12,Madhya Pradesh,MPPOKVVCL,Jabalpur Cc,1.501,54.85
+2026-12,Himachal Pradesh,HPSEBL,Kala Amb,2.611,88.97
+2026-12,Uttarakhand,UPCL,Kashipur,2.724,106.99
+2026-12,Chhattisgarh,CSPDCL,Korba City,0.0,0.0
+2026-12,Punjab,PSPCL,Khanna,0.001,0.03
+2026-12,Punjab,PSPCL,Ludhiana,1.2,135.72
+2026-12,Tamil Nadu,TANGEDCO,Madurai,0.004,0.29
+2026-12,Himachal Pradesh,HPSEBL,Nalagarh,0.138,1.99
+2026-12,Punjab,PSPCL,Nayanagal,0.0,0.0
+2026-12,Andhra Pradesh,APCPDCL,Ongole City,0.0,0.0
+2026-12,Himachal Pradesh,HPSEBL,Paonta,2.731,554.83
+2026-12,Himachal Pradesh,HPSEBL,Parwanoo,0.0,0.0
+2026-12,Punjab,PSPCL,Pathankot,2.0,603.0
+2026-12,Bihar,SBPDCL,Patna City,7.36,236.4
+2026-12,Chhattisgarh,CSPDCL,Raipur City,0.129,5.32
+2026-12,Gujarat,PGVCL,Rajkot,0.494,9.69
+2026-12,Uttarakhand,UPCL,Rishikesh,0.157,2.11
+2026-12,Tamil Nadu,TANGEDCO,Salem,0.018,0.47
+2026-12,Himachal Pradesh,HPSEBL,Sundernagar,0.87,22.09
+2026-12,Gujarat,DGVCL,Surat,0.343,12.2
+2026-12,Madhya Pradesh,MPPOKVVCL,Sagar City Dn,0.616,17.25
+2026-12,Tamil Nadu,TANGEDCO,Trichy,0.0,0.0
+2026-12,Tamil Nadu,TANGEDCO,Tuticorin,0.181,2.17
+2026-12,Rajasthan,AVVNL,Udaipur,1.509,32.44
+2026-12,Madhya Pradesh,MPPKVVCL,Ujjain City,1.192,86.6
+2026-12,Gujarat,MGVCL,Vadodara,0.072,1.24
+2026-12,Tamil Nadu,TANGEDCO,Vellore,0.0,0.0
+2026-12,Andhra Pradesh,APEPDCL,Visakhapatnam,0.423,10.71
+2026-12,Andhra Pradesh,APCPDCL,Vijayawada,0.0,0.0

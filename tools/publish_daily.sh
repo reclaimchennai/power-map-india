@@ -4,7 +4,7 @@
 #   2. every table (CSV.gz + Parquet) and the whole SQLite database, replaced as assets of the rolling
 #      `data-latest` release, so the multi-MB files never accumulate in git history
 #
-#   3. the live site's JSON (web/data/coal and web/data/live: the Coal Tracker and the map), as a third asset
+#   3. the live site's JSON (web/data/coal, web/data/live and web/data/bids: the Coal Tracker, the map and Power Bids), as a third asset
 #
 #   POWER_DB=/path/to/power.db PYTHON=/path/to/python [WEB_DATA=/path/to/web/data] tools/publish_daily.sh
 # PYTHON needs pandas + pyarrow; gh must be logged in and the repo's push key usable without a prompt.
@@ -29,7 +29,7 @@ s.backup(d); d.close(); s.close()' "$DB" "$WORK/power.db"
 (cd "$WORK" && zip -qr power-map-india-tables.zip data && zip -qj power-map-india-sqlite.zip power.db)
 ASSETS=("$WORK/power-map-india-tables.zip" "$WORK/power-map-india-sqlite.zip")
 if [ -d "$WEB_DATA/coal" ]; then
-  (cd "$WEB_DATA/.." && zip -qr "$WORK/power-map-india-dashboard-json.zip" data/coal data/live)
+  (cd "$WEB_DATA/.." && zip -qr "$WORK/power-map-india-dashboard-json.zip" data/coal data/live data/bids)
   ASSETS+=("$WORK/power-map-india-dashboard-json.zip")
 fi
 
@@ -38,7 +38,7 @@ NOTES="Refreshed daily from the live collector; last refresh ${DAY} (UTC).
 
 - power-map-india-tables.zip: every table in data/ as CSV (gzipped over 5 MB) and Parquet, with MANIFEST.csv and DICTIONARY.md
 - power-map-india-sqlite.zip: the whole SQLite database
-- power-map-india-dashboard-json.zip: the JSON behind the live site (data/coal: Coal Tracker; data/live: the map)
+- power-map-india-dashboard-json.zip: the JSON behind the live site (data/coal: Coal Tracker; data/live: the map; data/bids: Power Bids)
 
 Dated snapshots with the raw source reports are the vYYYY.MM.DD releases."
 if ! gh release view "$TAG" >/dev/null 2>&1; then

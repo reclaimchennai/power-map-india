@@ -20,11 +20,11 @@ DB_THEMES = {
     "stations": ["npp_stations", "npcil_units"],
     "generation": ["npp_station_daily", "npp_state_daily", "dgr_stations", "res_stations_daily",
                    "merit_state_daily", "merit_rt", "peak_demand_daily", "npp_state_capacity"],
-    "coal": ["coal_plants_daily", "coal_plants_monthly", "coal_import_power_monthly", "coal_supply", "coal_india_stats"],
+    "coal": ["coal_plants_daily", "coal_plants_monthly", "coal_import_power_monthly", "coal_supply", "coal_india_stats", "rail_loading_snap"],
     "gas": ["gas_plants_monthly", "gas_plants_annual"],
     "hydro": ["cwc_reservoir_weekly"],
     "tn_grid": ["sldc_versions", "sldc_rows", "tn_generation_mix", "tn_district", "vp_blocks"],
-    "procurement": ["deep_events", "deep_requisitions", "deep_bids"],
+    "procurement": ["deep_events", "deep_requisitions", "deep_bids", "deep_upcoming"],
     "power_quality": ["nfms_state", "nfms_city", "nfms_national"],
 }
 TABLE_DOC = {
@@ -54,6 +54,8 @@ TABLE_DOC = {
     "deep_events": "DEEP e-reverse auctions for short/medium-term power (MSTC): one row per auction, with buyer and time.",
     "deep_requisitions": "What each DEEP auction asked for: MW, delivery dates, daily hours, delivery point.",
     "deep_bids": "Accepted offers per DEEP request: MW booked and allotted, price as published (no unit printed; Rs/kWh inferred). Sellers are not named.",
+    "deep_upcoming": "DEEP auctions announced on the upgraded MSTC portal, with bid window and when the collector first and last saw them.",
+    "rail_loading_snap": "Indian Railways freight loading by commodity (FOIS RailSAHAY), as snapshotted: day, 7-day, month and year to date, million tonnes.",
     "nfms_state": "National Feeder Monitoring System: hours of supply and feeder integration per state.",
     "nfms_city": "NFMS reliability (SAIFI/SAIDI) per city/discom/month.",
     "nfms_national": "NFMS national snapshot (payload is JSON text).",
