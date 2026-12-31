@@ -4,13 +4,13 @@ Updated 2026-12-31 (UTC) from the live collector. Plain CSV, one row per day / w
 
 | File | Rows |
 |---|---|
-| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,005 |
+| [`coal_stock_national_daily.csv`](coal_stock_national_daily.csv) | 3,006 |
 | [`coal_rakes_daily.csv`](coal_rakes_daily.csv) | 14,060 |
-| [`coal_production_daily.csv`](coal_production_daily.csv) | 10,986 |
+| [`coal_production_daily.csv`](coal_production_daily.csv) | 10,987 |
 | [`coal_supply_monthly.csv`](coal_supply_monthly.csv) | 15,859 |
 | [`reservoirs_weekly.csv`](reservoirs_weekly.csv) | 4,749 |
 | [`rail_loading_daily.csv`](rail_loading_daily.csv) | 360 |
-| [`power_auctions.csv`](power_auctions.csv) | 7,524 |
+| [`power_auctions.csv`](power_auctions.csv) | 7,529 |
 
 - `coal_stock_national_daily`: CEA Daily Coal Stock Report summed over operating plants. `days_of_coal_at_requirement` = stock of plants that state a requirement ÷ that daily requirement (85% PLF), comparable across the whole record. CEA widened the report on 2021-11-14 (about 27 more plants). Receipt from 2021-09, consumption from 2021-11. Rows with an obvious typo (over 3 Mt and four times the plant's normative stock) are left out.
 - `coal_rakes_daily`: CIL's Rakes Data page (FOIS); CIL is the sum of its subsidiaries. Loaded from 2022-03-27.
